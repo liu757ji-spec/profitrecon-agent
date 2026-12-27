@@ -1,0 +1,9 @@
+Order ID,Item Name,Quantity,Order Value,Fees,Shipping,Refund,Cost,Sale Date
+1001,Handmade Ceramic Mug,2,64.00,6.21,5.40,0,18.00,2026-12-01
+1002,Linen Tote Bag,1,38.00,3.74,4.20,0,11.50,2026-12-02
+1003,Handmade Ceramic Mug,1,32.00,3.11,5.40,0,9.00,2026-12-03
+1003,Handmade Ceramic Mug,1,32.00,3.11,5.40,0,9.00,2026-12-03
+1004,Soy Candle - Fig,3,57.00,5.58,6.00,19.00,15.00,2026-12-04
+1005,Linen Tote Bag,1,38.00,3.74,4.20,0,11.50,2026-12-05
+1006,Enamel Pin Set,5,45.00,4.46,3.80,0,10.00,2026-12-06
+1007,Soy Candle - Fig,1,19.00,8.90,6.00,0,5.00,2026-12-07

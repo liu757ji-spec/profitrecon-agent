@@ -1,0 +1,45 @@
+title: ProfitRecon Agent
+eyebrow: SoloHost App
+description: >-
+  True-profit reconciliation for small online sellers. Upload a marketplace
+  order export (Etsy, Shopify, QuickBooks or generic CSV) and see profit
+  after fees, shipping, refunds and cost, reconciled to the cent.
+  Everything runs locally on your machine; your sales data never leaves it.
+footer_hint: No account, no API key, no cloud. Your CSV files stay on this computer.
+output_file: .env
+after_save: >-
+  Saved. Open the ProfitRecon Agent tab, then use "Try sample shop data"
+  or upload your own order export CSV to see your true profit.
+fields:
+  - name: BUSINESS_NAME
+    label: Business name
+    type: text
+    required: false
+    default: "My Shop"
+    help: Shown on your profit report. Example - Ana's Ceramics.
+    env_comment: Display name used on the profit report.
+  - name: CURRENCY
+    label: Currency
+    type: select
+    required: false
+    default: USD
+    help: Currency symbol used in the report. Amounts are read from your CSV as-is.
+    options:
+      - value: USD
+        label: US Dollar (USD)
+      - value: EUR
+        label: Euro (EUR)
+      - value: GBP
+        label: British Pound (GBP)
+      - value: INR
+        label: Indian Rupee (INR)
+  - name: TAX_RATE_PERCENT
+    label: Tax withheld rate (% of gross)
+    type: number
+    required: false
+    default: "0"
+    help: >-
+      If your marketplace withholds tax at source (for example GST/TDS),
+      enter the percentage of gross sales withheld. Leave 0 if tax is
+      already included in your fee lines or does not apply.
+    env_comment: Percentage of gross deducted as tax withheld in reconciliation.
